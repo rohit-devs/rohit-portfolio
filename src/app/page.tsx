@@ -28,50 +28,24 @@ export default function Home() {
           </div>
           
           <div className={styles.timeline}>
-            <div className={styles.timelineItem}>
-              <div className={styles.timelineDot} />
-              <div className={styles.timelineContent}>
-                <div className={styles.timelineHeader}>
-                  <h3>Android Development Intern</h3>
-                  <span className={styles.period}>Jul – Aug 2026</span>
+            {[
+              { role: 'Open Source Contributor', period: 'Dec 2026 – Present', company: 'Oppia Foundation · Remote', desc: 'Contributing to oppia/oppia: backend validation jobs, Playwright migration, and PR reviews. Working toward GSoC 2027, LFX, and Outreachy selection.' },
+              { role: 'Full Stack Intern', period: 'Jul – Sep 2026', company: 'The Developers Arena · Remote', desc: '2-month self-paced full-stack internship. Built and shipped web features end-to-end. ✓ Certificate' },
+              { role: 'Android Development Intern', period: 'Jul – Aug 2026', company: 'Cognifyz IT Solutions Pvt. Ltd.', desc: 'Built interactive Android applications covering Activities, RecyclerView, SQLite, and Intents. Recognized for dedication, attention to detail, and strong learning attitude. ✓ Certificate' },
+              { role: 'IT Intern', period: 'Jun – Sep 2026', company: 'Imperative Business Ventures Ltd (IBVL)', desc: '3-month rigorous internship program (min. 54 hrs/week). Worked on real-world IT projects in a professional environment. ✓ Certificate' },
+            ].map((job) => (
+              <div key={job.role + job.company} className={styles.timelineItem}>
+                <div className={styles.timelineDot} />
+                <div className={styles.timelineContent}>
+                  <div className={styles.timelineHeader}>
+                    <h3>{job.role}</h3>
+                    <span className={styles.period}>{job.period}</span>
+                  </div>
+                  <p className={styles.company}>{job.company}</p>
+                  <p className={styles.desc}>{job.desc}</p>
                 </div>
-                <p className={styles.company}>Cognifyz IT Solutions Pvt. Ltd.</p>
-                <p className={styles.desc}>
-                  Built interactive Android applications covering core concepts (Activities, RecyclerView, SQLite, Intents). 
-                  Recognized for dedication, attention to detail, and strong learning attitude.
-                </p>
               </div>
-            </div>
-
-            <div className={styles.timelineItem}>
-              <div className={styles.timelineDot} />
-              <div className={styles.timelineContent}>
-                <div className={styles.timelineHeader}>
-                  <h3>IT Intern</h3>
-                  <span className={styles.period}>Jun 2026 – Present</span>
-                </div>
-                <p className={styles.company}>Imperative Business Ventures Ltd (IBVL)</p>
-                <p className={styles.desc}>
-                  3-month rigorous internship program (min. 54 hrs/week). Working on real-world IT projects 
-                  in a professional environment.
-                </p>
-              </div>
-            </div>
-
-            <div className={styles.timelineItem}>
-              <div className={styles.timelineDot} />
-              <div className={styles.timelineContent}>
-                <div className={styles.timelineHeader}>
-                  <h3>Open Source & Freelance Developer</h3>
-                  <span className={styles.period}>2023 – Present</span>
-                </div>
-                <p className={styles.company}>Self-Directed · Remote</p>
-                <p className={styles.desc}>
-                  Maintained 5+ public repositories with 52+ contributions. Built client-facing web projects 
-                  and earned GitHub achievements (YOLO, Arachnophile, Star Gazer).
-                </p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>

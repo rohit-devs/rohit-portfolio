@@ -30,7 +30,7 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <p>
-              I’m a 2nd-year Information Technology undergraduate at{' '}
+              I’m a 3rd-year Information Technology undergraduate at{' '}
               <strong>Finolex Academy of Management and Technology (FAMT)</strong>, 
               Ratnagiri — affiliated with the University of Mumbai (2023–2027).
             </p>
@@ -62,8 +62,7 @@ export default function About() {
               <span className={styles.statLabel}>Shipped Projects</span>
             </div>
             <div className={styles.statCard}>
-              <span className={styles.statNumber}>2</span>
-              <span className={styles.statLabel}>Internships</span>
+              <span className={styles.statNumber}>3</span><span className={styles.statLabel}>Internships</span>
             </div>
             <div className={styles.statCard}>
               <span className={styles.statNumber}>1</span>
@@ -75,3 +74,4 @@ export default function About() {
     </section>
   );
 }
+
