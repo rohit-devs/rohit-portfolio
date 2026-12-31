@@ -129,8 +129,9 @@ export default function Home() {
               { category: 'Frontend', items: ['React.js', 'TypeScript', 'JavaScript', 'Next.js', 'HTML5/CSS3', 'Tailwind CSS', 'SCSS'] },
               { category: 'Backend', items: ['Python', 'FastAPI', 'Java', 'Spring Boot', 'Node.js', 'REST APIs'] },
               { category: 'Database', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Firebase', 'SQLite'] },
-              { category: 'AI & Tools', items: ['Google Gemini API', 'Claude API', 'Chrome Extensions (MV3)', 'Docker', 'Git/GitHub', 'Pygame'] },
+              { category: 'AI & Tools', items: ['Google Gemini API', 'Claude API', 'Chrome Extensions (MV3)', 'Docker', 'Git/GitHub ✓', 'Pygame'] },
               { category: 'Mobile', items: ['Android (Java)', 'Material Design'] },
+              { category: 'Certificates & Badges', items: ['CodeBits 4.0 Hackathon ✓ Certificate (Mar 2026)', 'Winter of Code Social 2026 ✓ Contributor', 'Open Source Connect India 2026 ✓ Contributor', 'Cognifyz Internship ✓ Certificate', 'IBVL Internship ✓ Certificate', 'Developers Arena Internship ✓ Certificate'] },
             ].map((group) => (
               <div key={group.category} className={styles.skillGroup}>
                 <h4>{group.category}</h4>
