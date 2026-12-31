@@ -20,7 +20,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
         >
-          FULL-STACK DEVELOPER · AI ENTHUSIAST · IT UNDERGRADUATE
+          FULL-STACK DEVELOPER · AI ENTHUSIAST · OPEN SOURCE CONTRIBUTOR
         </motion.p>
 
         <motion.h1
@@ -38,8 +38,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
         >
-          I build full-stack applications, AI-powered tools, and products that solve real problems.
-          Currently shipping impactful projects while pursuing B.E. Information Technology.
+          I build full-stack applications and AI-powered tools that solve real problems.
+          Open source contributor at Oppia, 3x intern, and 3rd-year B.E. Information Technology student.
         </motion.p>
 
         <motion.div
@@ -57,6 +57,9 @@ export default function Hero() {
           <a href="#contact" className={styles.secondaryBtn}>
             Contact Me
           </a>
+          <a href="https://github.com/rohit-devs" target="_blank" rel="noopener noreferrer" className={styles.secondaryBtn}>GitHub</a>
+          <a href="https://linkedin.com/in/rohitdmohotkar" target="_blank" rel="noopener noreferrer" className={styles.secondaryBtn}>LinkedIn</a>
+          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className={styles.secondaryBtn}>Resume</a>
         </motion.div>
       </div>
 
