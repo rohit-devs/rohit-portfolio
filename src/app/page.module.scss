@@ -350,3 +350,7 @@
     padding: 4rem 0;
   }
 }
+
+.skillsGrid { align-items: start; }
+.skillGroup:last-child { grid-column: 1 / -1; }
+.skillGroup:last-child .pill { white-space: nowrap; }
