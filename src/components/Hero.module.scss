@@ -216,3 +216,12 @@
     justify-content: center;
   }
 }
+
+.eyebrow {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  background: var(--card-bg);
+  backdrop-filter: blur(8px);
+}
